@@ -1,14 +1,9 @@
-const input = document.getElementById('meuInput');
-const btnExibir = document.getElementById('meuBotao');
-const mensagem = document.getElementById('exibirMsg');
+const titulo = document.getElementById('titulo');
+const btnMudar = document.getElementById('btnMudar');
 
- btnExibir.addEventListener("click", () => {
-
-    const nomeDigitado = input.value;
-
-    if (nomeDigitado) {
-        mensagem.innerText = `Olá, ${nomeDigitado}! Bem-vindo.`;
-    } else {
-        mensagem.innerText = "Por favor, digite um nome.";
-    }
+btnMudar.addEventListener('click', () => {
+    
+    titulo.innerText = "Texto alterado com JavaScript!";
+    
+    titulo.classList.add('text-primary', 'fw-bold');
 });
