@@ -3,19 +3,10 @@ let btnAdicionar = document.querySelector("#btnAdicionar");
 let listaTarefas = document.querySelector("#listaTarefas");
 
 btnAdicionar.addEventListener("click", () => {
-    let texto = inputItem.value;
-
-    if (texto.trim() !== "") {
-        let novoItem = document.createElement("li");
-        
-        novoItem.innerText = texto;
-        novoItem.classList.add("list-group-item");
-        
-        listaTarefas.appendChild(novoItem);
-        
-        inputItem.value = "";
-        inputItem.focus();
-    } else {
-        alert("Por favor, digite algo!");
-    }
+    
+    let valor = inputItem.value;
+    let novaLi = document.createElement("li");
+    novaLi.innerText = valor;
+    novaLi.className = "list-group-item";
+    listaTarefas.appendChild(novaLi);
 });
