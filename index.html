@@ -10,17 +10,18 @@
 
 <body class="bg-light">
 
-    <div class="container d-flex justify-content-center mt-5">
-        <div class="card p-4 shadow-sm" style="width: 18rem;">
-            <div class="card-body text-center">
-                
-                <h5 id="titulo" class="card-title mb-3">Clique no botão para mudar este texto.</h5>
-                
-                <button id="btnMudar" class="btn btn-primary">Mudar Texto</button>
-                
+    <main class="container mt-5">
+        <div class="card p-4 shadow-sm">
+            <h2 class="mb-3">Minha Lista de Tarefas</h2>
+            
+            <div class="input-group mb-3">
+                <input type="text" id="inputItem" class="form-control" placeholder="Digite um item...">
+                <button id="btnAdicionar" class="btn btn-success">Adicionar</button>
             </div>
+
+            <ul id="listaTarefas" class="list-group"></ul>
         </div>
-    </div>
+    </main>
 
     <script src="script.js"></script>
 </body>
