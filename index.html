@@ -2,27 +2,45 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atividade PEND</title>
+    <title>Lista de Tarefas</title>
+
+    <link 
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+      rel="stylesheet">
 </head>
-
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" >
-
 <body class="bg-light">
 
-    <div class="container d-flex justify-content-center mt-5">
-        <div class="card p-4 shadow-sm" style="width: 18rem;">
-            <div class="card-body text-center">
-                
-                <h5 id="titulo" class="card-title mb-3">Clique no botão para mudar este texto.</h5>
-                
-                <button id="btnMudar" class="btn btn-primary">Mudar Texto</button>
-                
+    <main class="container mt-5">
+        <h1 class="text-center mb-4">📋 Lista de Tarefas</h1>
+
+        <div class="card">
+            <div class="card-body">
+
+                <div class="mb-3">
+                    <label class="form-label">Nova tarefa</label>
+                    <input 
+                      type="text" 
+                      id="inputTarefa" 
+                      class="form-control"
+                      placeholder="Digite a tarefa">
+                </div>
+
+                <button id="btnAdicionar" class="btn btn-primary">
+                    Adicionar
+                </button>
+
+                <hr>
+
+                <p id="mensagem" class="fw-bold"></p>
+
+                <ul id="listaTarefas" class="list-group mt-3">
+                    <!-- Tarefas serão adicionadas aqui -->
+                </ul>
+
             </div>
         </div>
-    </div>
+    </main>
 
     <script src="script.js"></script>
 </body>
 </html>
-

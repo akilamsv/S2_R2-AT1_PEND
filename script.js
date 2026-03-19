@@ -1,9 +1,28 @@
-const titulo = document.getElementById('titulo');
-const btnMudar = document.getElementById('btnMudar');
+let inputTarefa = document.querySelector("#inputTarefa");
+let btnAdicionar = document.querySelector("#btnAdicionar");
+let mensagem = document.querySelector("#mensagem");
+let listaTarefas = document.querySelector("#listaTarefas");
 
-btnMudar.addEventListener('click', () => {
+btnAdicionar.addEventListener("click", () => {
+
+    let texto = inputTarefa.value;
+
+    if (texto.trim() === "") {
+        mensagem.innerText = "Tarefa vazia!";
+        mensagem.className = "fw-bold text-danger";
+    } else {
     
-    titulo.innerText = "Texto alterado com JavaScript!";
-    
-    titulo.classList.add('text-primary', 'fw-bold');
+        let novaLi = document.createElement("li");
+
+        novaLi.innerText = texto;
+
+        novaLi.className = "list-group-item";
+
+        listaTarefas.appendChild(novaLi);
+
+        mensagem.innerText = "Tarefa adicionada com sucesso!";
+        mensagem.className = "fw-bold text-success";
+
+        inputTarefa.value = "";
+    }
 });
